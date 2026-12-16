@@ -184,7 +184,7 @@ design:
     space_below_headline: 0.5cm
     space_below_connections: 0.5cm
     connections:
-      show_icons: false
+      show_icons: true
       separator: "•"
       space_between_connections: 0.4cm
   section_titles:
