@@ -197,7 +197,8 @@ design:
   templates:
     time_span: ''
     education_entry:
-      main_column: "**INSTITUTION**, DEGREE_WITH_AREA -- LOCATION\nSUMMARY\nHIGHLIGHTS"
+      main_column: "**INSTITUTION**, DEGREE_WITH_AREA\nSUMMARY\nHIGHLIGHTS"
+      degree_column: ""
       date_and_location_column: DATE
     normal_entry:
       main_column: "**NAME** -- **LOCATION**\nSUMMARY\nHIGHLIGHTS"
