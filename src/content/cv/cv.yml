@@ -13,9 +13,8 @@ cv:
     education:
       - institution: University of Illinois Chicago
         area: Biomedical Engineering
-        degree: B.Sc.
-        start_date: 2022-09
-        end_date: 2026-12
+        degree: Bachelors of Science
+        end_date: 2027-05
         location: Chicago, IL
 
     experience:
