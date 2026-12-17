@@ -230,7 +230,7 @@ design:
     show_time_spans_in: []
   entries:
     short_second_row: false
-    date_and_location_width: 3.0cm
+    date_and_location_width: 4.0cm
   templates:
     time_span: ''
     education_entry:
