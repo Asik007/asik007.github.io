@@ -97,7 +97,6 @@ cv:
   name: Albert Einstein
   location: Princeton, NJ
   email: einstein@example.com
-  phone: tel:+1-000-000-0000
   website: https://example.github.io
   social_networks:
     - network: GitHub
