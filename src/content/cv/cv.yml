@@ -22,19 +22,19 @@ cv:
       - label: Languages
         details: Python, C++, MATLAB, R, VHDL, SQL, Bash/Shell
       - label: ML & Computer Vision
-        details: OpenCV, ONNX, NumPy, Pandas, Scikit-learn, Pytorch
+        details: OpenCV, ONNX, NumPy, Scikit-learn, Pandas
       - label: CAD & Simulation
         details: SolidWorks (CSWP), Inventor, Fusion 360, AutoCAD, Simulink, LTspice
       - label: Design
-        details: Microfabrication, Mold & Co-Molding, Additive & Subtractive Manufacturing
+        details: Microfabrication, Mold & Co-Molding, 3D Printing (FDM/SLA), Milling/Turning, Laser Cutting
       - label: Embedded & Hardware
         details: KiCad, Altium, Arduino, Microcontrollers, VHDL, FPGA (Vivado, ISE)
       - label: Microfabrication & Wet Lab
-        details: Soft Lithography, Photolithography, Confocal Microscopy, Microfluidics
+        details: Soft Lithography, Photolithography, Microfluidics, Confocal Microscopy
       - label: Biological
         details: BSL1, Adherent Mammalian Cell Culture (HUVEC & CHO), HUVEC Spheroid Culture, Staining (Trypan, Hoechest, Phalloidin), PCR, ELISA, Nanodrop
-      - label: Prototyping & DevOps
-        details: 3D Printing (FDM/SLA), Milling/Turning, Laser Cutting, Linux, Docker, Git, CI/CD, LaTeX
+      - label: DevOps
+        details:  Linux, Docker, Git, CI/CD, LaTeX
 
 
     Engineering Experience:
