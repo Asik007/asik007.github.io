@@ -246,7 +246,7 @@ design:
         **TITLE**
         SUMMARY
         AUTHORS
-        **JOURNAL** (URL)
+        **JOURNAL** URL
       date_and_location_column: DATE
     experience_entry:
       main_column: "**COMPANY**, POSITION \nSUMMARY\nHIGHLIGHTS"
