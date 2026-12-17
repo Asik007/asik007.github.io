@@ -230,7 +230,7 @@ design:
     show_time_spans_in: []
   entries:
     short_second_row: false
-    date_and_location_width: 4.0cm
+    date_and_location_width: 4.2cm
   templates:
     single_date: MONTH_NAME YEAR
     time_span: ''
