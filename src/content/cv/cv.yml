@@ -232,7 +232,7 @@ design:
     short_second_row: false
     date_and_location_width: 4.0cm
   templates:
-    single_date: MONTH YEAR
+    single_date: MONTH_NAME YEAR
     time_span: ''
     education_entry:
       main_column: "**INSTITUTION**, DEGREE_WITH_AREA\nSUMMARY\nHIGHLIGHTS"
