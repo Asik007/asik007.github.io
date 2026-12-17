@@ -125,7 +125,7 @@ cv:
       - company: Institute for Advanced Study
         position: Professor
         location: Princeton, NJ
-        start_date: 1933
+        start_date: 1933-11
         end_date: present
         highlights:
           - Developed unified field theory research program
@@ -135,8 +135,8 @@ cv:
       - company: University of Berlin
         position: Professor and Director
         location: Berlin, Germany
-        start_date: 1914
-        end_date: 1933
+        start_date: 1914-12
+        end_date: 1933-12
         highlights:
           - Developed the general theory of relativity (1915)
           - Predicted gravitational waves and black holes
