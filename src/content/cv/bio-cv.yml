@@ -49,6 +49,7 @@ design:
     section_titles: rgb(0,0,0)
     links: rgb(0,0,0)
   typography:
+    alignment: justified-with-no-hyphenation
     font_family:
       body: XCharter
       name: XCharter
