@@ -18,6 +18,24 @@ cv:
         degree: Bachelors of Science
         end_date: 2027-05
         location: Chicago, IL
+    skills:
+      - label: Languages
+        details: Python, C++, VHDL, MATLAB, SQL, Bash/Shell
+      - label: ML & Computer Vision
+        details: PyTorch, OpenCV, ONNX, NumPy, Pandas, Scikit-learn, CUDA
+      - label: CAD & Simulation
+        details: SolidWorks (CSWP), Inventor, Fusion 360, AutoCAD, Simulink, LTspice
+      - label: Design
+        details: Microfabrication, Mold & Co-Molding, Additive & Subtractive Manufacturing
+      - label: Embedded & Hardware
+        details: KiCad, Altium, Arduino, Microcontrollers, VHDL, FPGA (Vivado, ISE)
+      - label: Microfabrication & Wet Lab
+        details: Soft Lithography, Photolithography, Confocal Microscopy, Microfluidics
+      - label: Biological
+        details: BSL1, Adherent Mammalian Cell Culture (HUVEC & CHO), HUVEC Spheroid Culture, Staining (Trypan, Hoechest, Phalloidin), PCR, ELISA, Nanodrop
+      - label: Prototyping & DevOps
+        details: 3D Printing (FDM/SLA), Milling/Turning, Laser Cutting, Linux, Docker, Git, CI/CD, LaTeX
+
 
     Engineering Experience:
       - company: Biological Microsystems Lab
@@ -68,7 +86,7 @@ cv:
       - name: "[Automated Bulbar Conjunctiva Imaging Device, Segmentation and Analysis - Cat's Eye](https://github.com/asik007/cats-eye-python)"
         start_date: 2025-07
         end_date: 2026-05
-        summary: Capstone project developing a portable bulbar conjunctiva imaging platform and computer vision tool for microvascular isolation and analysis.
+        summary: Capstone project developing a portable conjunctiva imaging system and computer vision tool for microvascular detection, isolation, and analysis.
         highlights:
           - Created a portable imaging device for the bulbar conjunctiva using the engineering design process
           - Built automated Python computer vision pipeline for vessel segmentation and morphological analysis
@@ -76,7 +94,7 @@ cv:
 
       - name: "[Automated Microdroplet Analysis - Tapioca](https://github.com/asik007/tapioca)"
         date: '2023'
-        summary: Automated droplet segmentation via visual transformer
+        summary: Automated droplet segmentation via visual transformer for Biological Microfluidics Lab
         highlights:
           - Utilized SOTA ViT-based architecture for droplet segmentation and tracking
           - Developed a easy-to-use Python package and front-end GUI
@@ -123,26 +141,6 @@ cv:
           - Eddington, David
         journal: Chicago Area Undergraduate Research Symposium
         date: 2025
-
-
-
-    skills:
-      - label: Languages
-        details: Python, C++, VHDL, MATLAB, SQL, Bash/Shell
-      - label: ML & Computer Vision
-        details: PyTorch, OpenCV, ONNX, NumPy, Pandas, Scikit-learn, CUDA
-      - label: CAD & Simulation
-        details: SolidWorks (CSWP), Inventor, Fusion 360, AutoCAD, Simulink, LTspice
-      - label: Design
-        details: Microfabrication, Mold & Co-Molding, Additive & Subtractive Manufacturing
-      - label: Embedded & Hardware
-        details: KiCad, Altium, Arduino, Microcontrollers, VHDL, FPGA (Vivado, ISE)
-      - label: Microfabrication & Wet Lab
-        details: Soft Lithography, Photolithography, Confocal Microscopy, Microfluidics
-      - label: Biological
-        details: BSL1, Adherent Mammalian Cell Culture (HUVEC & CHO), HUVEC Spheroid Culture, Staining (Trypan, Hoechest, Phalloidin), PCR, ELISA, Nanodrop
-      - label: Prototyping & DevOps
-        details: 3D Printing (FDM/SLA), Milling/Turning, Laser Cutting, Linux, Docker, Git, CI/CD, LaTeX
 
     awards:
       - name: UIC Engineering Expo - Best in Show
