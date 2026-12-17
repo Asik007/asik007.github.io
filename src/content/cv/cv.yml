@@ -20,9 +20,9 @@ cv:
         location: Chicago, IL
     skills:
       - label: Languages
-        details: Python, C++, VHDL, MATLAB, SQL, Bash/Shell
+        details: Python, C++, MATLAB, R, VHDL, SQL, Bash/Shell
       - label: ML & Computer Vision
-        details: PyTorch, OpenCV, ONNX, NumPy, Pandas, Scikit-learn, CUDA
+        details: OpenCV, ONNX, NumPy, Pandas, Scikit-learn, Pytorch
       - label: CAD & Simulation
         details: SolidWorks (CSWP), Inventor, Fusion 360, AutoCAD, Simulink, LTspice
       - label: Design
