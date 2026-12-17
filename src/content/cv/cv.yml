@@ -230,7 +230,7 @@ design:
     show_time_spans_in: []
   entries:
     short_second_row: false
-    date_and_location_width: 3.0cm
+    date_and_location_width: 4.3cm
   templates:
     single_date: MONTH_NAME YEAR
     date_range: START_DATE – END_DATE
@@ -244,6 +244,5 @@ design:
     experience_entry:
       main_column: "**COMPANY**, POSITION \nSUMMARY\nHIGHLIGHTS"
       date_and_location_column: DATE
-      date_and_location_width: 4.5cm
 
       
