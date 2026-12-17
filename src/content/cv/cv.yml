@@ -230,10 +230,10 @@ design:
     show_time_spans_in: []
   entries:
     short_second_row: false
-    date_and_location_width: 4.2cm
+    date_and_location_width: 4.5cm
   templates:
     single_date: MONTH_NAME YEAR
-    time_span: ''
+    date_range: START_DATE – END_DATE
     education_entry:
       main_column: "**INSTITUTION**, DEGREE_WITH_AREA\nSUMMARY\nHIGHLIGHTS"
       degree_column: ""
