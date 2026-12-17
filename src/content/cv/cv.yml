@@ -241,6 +241,13 @@ design:
     normal_entry:
       main_column: "**NAME** -- **LOCATION**\nSUMMARY\nHIGHLIGHTS"
       date_and_location_column: DATE
+    publications_entry:
+      main_column: |-
+        **TITLE**
+        SUMMARY
+        AUTHORS
+        **JOURNAL** (URL)
+      date_and_location_column: DATE
     experience_entry:
       main_column: "**COMPANY**, POSITION \nSUMMARY\nHIGHLIGHTS"
       date_and_location_column: DATE      
