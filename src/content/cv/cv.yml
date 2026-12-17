@@ -231,6 +231,8 @@ design:
   entries:
     short_second_row: false
     date_and_location_width: 3.8cm
+  links:
+    show_external_link_icon: true   # default is fals
   templates:
     single_date: "MONTH_NAME YEAR"
     date_range: "START_DATE - END_DATE"
