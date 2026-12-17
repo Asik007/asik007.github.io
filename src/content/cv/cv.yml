@@ -233,7 +233,7 @@ design:
     date_and_location_width: 4.3cm
   templates:
     single_date: MONTH_NAME YEAR
-    date_range: START_DATE – END_DATE
+    date_range: START_DATE–END_DATE
     education_entry:
       main_column: "**INSTITUTION**, DEGREE_WITH_AREA\nSUMMARY\nHIGHLIGHTS"
       degree_column: ""
