@@ -1,39 +1,4 @@
-locale:
-  language: english
-  last_updated: Last updated in
-  month: month
-  months: months
-  year: year
-  years: years
-  present: Present
-  month_abbreviations:
-    - Jan
-    - Feb
-    - Mar
-    - Apr
-    - May
-    - June
-    - July
-    - Aug
-    - Sept
-    - Oct
-    - Nov
-    - Dec
-  month_names:
-    - January
-    - February
-    - March
-    - April
-    - May
-    - June
-    - July
-    - August
-    - September
-    - October
-    - November
-    - December
 
-    
 
 cv:
   name: Advik Sikligar
@@ -189,6 +154,42 @@ cv:
       - name: Certified SolidWorks Professional (CSWP)
         date: 2025-06
 
+locale:
+  language: english
+  last_updated: Last updated in
+  month: month
+  months: months
+  year: year
+  years: years
+  present: Present
+  month_abbreviations:
+    - Jan
+    - Feb
+    - Mar
+    - Apr
+    - May
+    - June
+    - July
+    - Aug
+    - Sept
+    - Oct
+    - Nov
+    - Dec
+  month_names:
+    - January
+    - February
+    - March
+    - April
+    - May
+    - June
+    - July
+    - August
+    - September
+    - October
+    - November
+    - December
+
+
 design:
   theme: harvard
   page:
@@ -204,6 +205,7 @@ design:
     section_titles: rgb(0,0,0)
     links: rgb(0,0,0)
   typography:
+    alignment: justified-with-no-hyphenation
     font_family:
       body: XCharter
       name: XCharter
@@ -230,10 +232,10 @@ design:
     show_time_spans_in: []
   entries:
     short_second_row: false
-    date_and_location_width: 4.3cm
+    date_and_location_width: 3.5cm
   templates:
-    single_date: MONTH_NAME YEAR
-    date_range: START_DATE–END_DATE
+    single_date: "MONTH_NAME YEAR"
+    date_range: "START_DATE - END_DATE"
     education_entry:
       main_column: "**INSTITUTION**, DEGREE_WITH_AREA\nSUMMARY\nHIGHLIGHTS"
       degree_column: ""
@@ -243,6 +245,4 @@ design:
       date_and_location_column: DATE
     experience_entry:
       main_column: "**COMPANY**, POSITION \nSUMMARY\nHIGHLIGHTS"
-      date_and_location_column: DATE
-
-      
+      date_and_location_column: DATE      
