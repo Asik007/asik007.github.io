@@ -35,7 +35,6 @@ const projects = defineCollection({
 });
 
 // ------------------- Zod Schemas (runtime validation & type inference) -------------------
-// src/content/config.ts
 // ---------- Helper schemas ----------
 
 // An entry can be a simple string or an object with any keys.
@@ -82,17 +81,5 @@ const cv = defineCollection({
     cv: CvSchema,
   }),
 });
-
-
-
-// // ------------------- Inferred Types (optional, for use in components) -------------------
-
-// export type RenderCVEntry = z.infer<typeof RenderCVEntrySchema>;
-// export type RenderCV = z.infer<typeof RenderCVSchema>;
-// // You can also infer the exact collection entry type:
-// export type CVCollectionEntry = {
-//   id: string;
-//   data: z.infer<typeof cv.schema>;
-// };
 
 export const collections = { blog, cv, projects };

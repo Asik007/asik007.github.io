@@ -4,8 +4,6 @@ import CVSection from '../components/cv/CVSection.astro';
 import { Image } from 'astro:assets';
 import TableContent from '../components/TableContent.astro';
 import CV_image from '../content/cv/cv-image.jpg';
-
-import pdfIcon from '../assets/pdf.svg';
 import { CV_PDF_PATH } from '../consts';
 // import { site } from '../config/site';
 import Page from '../layouts/BlogPost.astro';
@@ -20,9 +18,7 @@ import {getCollection} from 'astro:content';
 const cvEntries = await getCollection('cv');
 const cvEntry = cvEntries[0]; // Get the first (and only) entry
 
-// const format = site.cv.format;
 const format = 'rendercv'; // or 'jsonresume' depending on your data
-// console.log('CV Format:', cvEntry.data);
 
 const rc = cvEntry.data.cv ?? null;
 const education = rc?.sections?.education ?? [];
@@ -31,15 +27,6 @@ const rcPublications = rc?.sections?.publications ?? [];
 const awards = rc?.sections?.awards ?? [];
 const skills = rc?.sections?.skills ?? []
 const interests = rc?.sections?.interests ?? [];
-
-// console.log('CV Entry:', rc);
-// console.log('Education:', education);
-// console.log('Experience:', experience);
-// console.log('Publications:', rcPublications);
-// console.log('Awards:', awards);
-// console.log('Skills:', skills);
-// console.log('Interests:', interests);
-console.log('CV PDF Path:', CV_PDF_PATH);
 
 // Build sidebar TOC items based on which sections have data
 type TocItem = {depth: number; label: string; href: string };
@@ -129,7 +116,7 @@ if (format === 'rendercv' && rc) {
                         {index > 0 && (<hr class="divider" />)}
                         <CVEntry
                           key={e.id}
-                          title={e.institution + ` — ${e.degree}` ?? ''}
+                          title={e.degree ? `${e.institution} — ${e.degree}` : e.institution}
                           subtitle={e.area}
                           location={e.location}
                           dates={formatDateRange(e.start_date, e.end_date)}
