@@ -1,0 +1,254 @@
+cv:
+  name: Advik Sikligar
+  # headline: Biomedical Engineering Student | Microfluidics, Computer Vision & Embedded Systems
+  # location: Chicago, IL
+  email: adviksikligar@gmail.com
+  # website: http://asik007.github.io
+  phone: "+18476128958"
+  social_networks:
+    - network: LinkedIn
+      username: advik-sikligar
+    - network: GitHub
+      username: asik007
+  sections:
+    education:
+      - institution: University of Illinois Chicago
+        area: Biomedical Engineering
+        degree: Bachelors of Science
+        end_date: 2027-05
+        location: Chicago, IL
+    skills:
+      - label: Languages
+        details: Python, C++, MATLAB, R, VHDL, SQL, Bash/Shell
+      - label: ML & Computer Vision
+        details: OpenCV, ONNX, NumPy, Scikit-learn, Pandas, Excel, PowerPoint
+      - label: CAD & Simulation
+        details: SolidWorks (CSWP), Inventor, Fusion 360, AutoCAD, Simulink, LTspice
+      # CUT: irrelevant to a regulatory data/systems role; keeps page short
+      # - label: Design
+      #   details: Microfabrication, Mold & Co-Molding, 3D Printing (FDM/SLA), Milling/Turning, Laser Cutting
+      # CUT: hardware skills not relevant to this role
+      # - label: Embedded & Hardware
+      #   details: KiCad, Altium, Arduino, Microcontrollers, VHDL, FPGA (Vivado, ISE)
+      # CUT: wet-lab skills not relevant to regulatory information/data work
+      # - label: Microfabrication & Wet Lab
+      #   details: Soft Lithography, Photolithography, Microfluidics, Confocal Microscopy
+      # CUT: detailed wet-lab bench skills not relevant; life-sciences interest is already shown via lab + publications
+      # - label: Biological
+      #   details: BSL1, Adherent Mammalian Cell Culture (HUVEC & CHO), HUVEC Spheroid Culture, Staining (Trypan, Hoechest, Phalloidin), PCR, ELISA, Nanodrop
+      - label: DevOps
+        details:  Linux, Docker, Git, CI/CD, LaTeX
+
+    projects:
+      - name: "[Automated Conjunctiva Imaging Device, Segmentation and Analysis - Cat's Eye](https://github.com/asik007/cats-eye-python)"
+        start_date: 2025-07
+        end_date: 2026-05
+        summary: Capstone project developing a portable conjunctiva imaging system and computer vision tool for microvascular detection, isolation, and analysis.
+        highlights:
+          - Created a portable imaging device for the bulbar conjunctiva using the engineering design process
+          - Built automated Python computer vision pipeline for vessel segmentation and morphological analysis
+          # CUT: duplicate of the Awards section entry, so remove from here
+          - Awarded Best in Show (Biomedical Engineering Division) at UIC Engineering Expo 2026
+
+      - name: "[Automated Microdroplet Analysis - Tapioca](https://github.com/asik007/tapioca)"
+        date: '2023'
+        summary: Automated droplet segmentation via visual transformer for Biological Microfluidics Lab
+        highlights:
+          - Utilized visual transformer-based (ViT) architecture in a AI-enabled workflow for droplet segmentation and tracking
+          - Developed an easy-to-use Python package and front-end GUI
+          - Reduced analysis time from hours to minutes for rapid iteration and optimization
+
+
+    Engineering Experience:
+      - company: Biological Microsystems Lab
+        position: BioMicrofluidics Research Assistant
+        start_date: 2023-04
+        end_date: present
+        location: Chicago, IL
+        highlights:
+          - Generated pilot data that garnered a NIH R21 grant
+          - Developed software and hardware to streamline / automate analysis for microfluidic devices
+          - Executed device fabrication, cell culture protocols, and optical/confocal microscopy
+          # CUT: equipment maintenance not relevant to this role
+          # - Conducted maintenance and calibration of SLA, FDM, and microfabrication equipment
+          - Prepared and delivered weekly progress updates and data summaries
+
+      - company: UIC Department of BME
+        position: Teaching Assistant
+        start_date: 2024-08
+        end_date: 2024-12
+        location: Chicago, IL
+        highlights:
+          - Guided 30+ students through coursework in CAD(SolidWorks), electrical design, and embedded systems (Arduino)
+          - Provided technical support during office hours, troubleshooting circuits, and debugging code
+          - Evaluated assignments providing targeted feedback to improve clarity and design quality
+          - Collaborated with course faculty to develop and refine exercises and course materials
+
+      - company: Engineering Design Team - UIC
+        position: President, Mechanical & Electronics Captain
+        start_date: 2022-08
+        end_date: 2025-04
+        location: Chicago, IL
+        highlights:
+          - Mechanical and Electrical Lead for the UAV team leading the design, CAD, simulation, and testing
+          # CUT: admin liaison adds least value here (org skills are shown by the budget bullet)
+          # - Acted as a liaison between the team and university administration
+          - Balanced budget across 4 sub-teams while assisting with sponsorships, and outreach
+          - Coordinated logistics, meetings, and onboarding for new members
+
+      - company: Engineering World Health
+        position: Treasurer, Member
+        start_date: 2023-08
+        end_date: 2025-04
+        location: Chicago, IL
+        highlights:
+          - Managed financial records, budget tracking, and reporting for projects and events
+          # CUT: if still over one page, comment out these two bullets (or the whole EWH entry)
+          - Assisted in assembly and testing of medical simulation device
+          # CUT: if still over one page, comment out these two bullets (or the whole EWH entry)
+          - Communicated regularly with faculty advisor to coordinate plans and future steps
+
+    
+    publications:
+      - title: A systematic investigation of endothelial cell behavior under hydrostatic pressure
+        authors:
+          - Giulia Venturini
+          - "*Advik Sikligar*"
+          - Giulia De Campo
+          - David T Eddington
+        journal: Scientific Reports
+        date: 2025-10
+        doi: 10.1038/s41598-025-16094-2
+
+      - title: Microfluidic Platform for Personalized Immunotherapy Screening with Core-Needle Biopsies
+        authors:
+          - "*Advik Sikligar*"
+          - Yoo, Jeonghun
+          - Lee, Steve
+          - Eddington, David
+        journal: BMES Annual Meeting
+        date: 2025-10
+
+      # CUT: duplicate title of the BMES entry above (same work, symposium version)
+      # - title: Microfluidic Platform for Personalized Immunotherapy Screening with Core-Needle Biopsies
+      #   authors:
+      #     - "*Advik Sikligar*"
+      #     - Elie Abi Kalil
+      #     - Lee, Steve
+      #     - Eddington, David
+      #   journal: Chicago Area Undergraduate Research Symposium
+      #   date: 2025-04
+
+    # awards:
+    #   - name: UIC Engineering Expo - Best in Show
+    #     date: 2026-05
+    #     highlights:
+    #       - Conjunctiva Bulbar Handheld Imaging Device (Biomedical Engineering Department)
+
+    # CUT: CSWP is CAD-specific and not relevant to this role; saves an entry + section heading
+    # certifications:
+    #   - name: Certified SolidWorks Professional (CSWP)
+    #     date: 2025-06
+
+locale:
+  language: english
+  last_updated: Last updated in
+  month: month
+  months: months
+  year: year
+  years: years
+  present: Present
+  month_abbreviations:
+    - Jan
+    - Feb
+    - Mar
+    - Apr
+    - May
+    - June
+    - July
+    - Aug
+    - Sept
+    - Oct
+    - Nov
+    - Dec
+  month_names:
+    - January
+    - February
+    - March
+    - April
+    - May
+    - June
+    - July
+    - August
+    - September
+    - October
+    - November
+    - December
+
+design:
+  theme: harvard
+  page:
+    top_margin: 0.5in
+    bottom_margin: 0.5in
+    left_margin: 0.5in
+    right_margin: 0.5in
+    show_top_note: false
+  colors:
+    name: rgb(0,0,0)
+    headline: rgb(0,0,0)
+    connections: rgb(0,0,0)
+    section_titles: rgb(0,0,0)
+    links: rgb(0,0,0)
+  typography:
+    alignment: justified-with-no-hyphenation
+    font_family:
+      body: XCharter
+      name: XCharter
+      headline: XCharter
+      connections: XCharter
+      section_titles: XCharter
+    font_size:
+      # OPTIONAL: if it still spills, drop name size slightly (no content changed)
+      name: 20pt
+      # name: 22pt
+      connections: 9pt
+      section_titles: 1.0em
+  header:
+    space_below_name: 0.25cm
+    space_below_headline: 0.25cm
+    space_below_connections: 0.5cm
+    connections:
+      show_icons: true
+      separator: "•"
+      space_between_connections: 0.4cm
+  section_titles:
+    type: with_partial_line
+    space_below: 0.2cm
+  sections:
+    space_between_regular_entries: 1em
+    show_time_spans_in: []
+  entries:
+    short_second_row: false
+    date_and_location_width: 4.6cm
+  links:
+    show_external_link_icon: true   # default is fals
+  templates:
+    single_date: "MONTH_NAME YEAR"
+    date_range: "START_DATE - END_DATE"
+    education_entry:
+      main_column: "**INSTITUTION**, DEGREE_WITH_AREA\nSUMMARY\nHIGHLIGHTS"
+      degree_column: ""
+      date_and_location_column: DATE
+    normal_entry:
+      main_column: "**NAME** -- **LOCATION**\nSUMMARY\nHIGHLIGHTS"
+      date_and_location_column: DATE
+    publication_entry:
+      main_column: |-
+        **TITLE**
+        SUMMARY
+        AUTHORS
+        **JOURNAL** URL
+      date_and_location_column: DATE
+    experience_entry:
+      main_column: "**COMPANY**, POSITION \nSUMMARY\nHIGHLIGHTS"
+      date_and_location_column: DATE
